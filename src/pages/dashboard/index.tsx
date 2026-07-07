@@ -94,7 +94,7 @@ export default function Dashboard({user}: HomeProps) {  // Desestruturação do 
                 user: user.email,
                 public: publicTask,
             });
-            Toastify.success('Tarefa registrada com sucesso');
+            
 
             setInput(''); // Limpa o input
             setPublicTask(false); // Limpa o estado da tarefa pública
@@ -163,7 +163,7 @@ export default function Dashboard({user}: HomeProps) {  // Desestruturação do 
                   {item.public && (
                       <div className={styles.tagContainer}>
                       <label className={styles.tag}>Publico</label> 
-                      <button className={styles.shareButton}onClick={() => handleShareTask(item.id)}>
+                      <button className={styles.shareButton}onClick={() => handleShareTask(item.id)}>  
                         <FiShare2 size={22} color="#3183ff" />
                       </button>
                   </div>
