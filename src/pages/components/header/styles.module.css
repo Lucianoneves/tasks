@@ -1,0 +1,68 @@
+
+
+.header{
+    width: 100%;
+    height: 76px;
+    background-color: #0a0a0aff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content{
+    padding: 0 18px;
+    width: 100%;
+    max-width: 1024px;  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.content a {
+    text-decoration: none;
+    
+}
+
+.Logo{ 
+    color: #fff;
+    font-size: 24px;
+    }
+
+    .Logo span{
+        color: #791d06ff;
+        padding-left: 2px;
+    }
+
+    .loginButton{
+        background: transparent;
+        padding: 8px 32px;
+        border-radius: 32px;
+        border: 1px solid #fff;
+        color: #fff;
+       border: 1.5px solid #fff;
+       cursor: pointer;
+       transition: all 0.3s ease-in-out;
+    }
+
+    .loginButton:hover{
+        transform: scale(1.1);
+        background: #fff;
+        color: #0f0f0f;
+        font-weight: bold;
+   
+    }
+
+    .nav{
+        display: flex;
+        align-items: center;
+       
+    }
+
+    .link{
+        background-color: #f1f1f1;
+        color: #070707ff;
+        padding: 4px 14px;
+        border-radius: 32px;
+        margin-right: 0 12px;       
+    }

@@ -1,0 +1,61 @@
+ 
+
+ .container{
+    width: 100%; 
+    max-width: 1024px; 
+    margin:  40px auto 0 auto;
+    padding: 0 16px;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+ }
+
+ .main{
+    width: 100%; 
+ } 
+ .main h1{
+    margin-bottom: 16px;
+    
+ }
+
+ .task{
+    border: 1px solid #ccc;
+    padding: 14px; 
+    line-height: 150%;  
+    border-radius: 4px;	
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    
+ }
+ .task p{
+    white-space: pre-wrap;
+   width: 100%;
+ }
+
+
+ .commentsContainer{
+    margin: 18px 0; 
+    width: 100%;  
+    max-width: 1024px;  
+ }
+
+ .commentsContainer h2{
+    margin: 14px 0;  
+ } 
+
+ .button{
+    width: 100%;  
+    padding: 12ps 0 ;
+    border: 0; 
+    color: #fff; 
+    background-color: #3183ff;  
+    font-size: 16px;
+    cursor: pointer;
+ }
+
+ .button:disabled{
+    background-color: #22418f;
+    cursor: not-allowed;
+ }

@@ -1,0 +1,131 @@
+.container{
+    width: 100%;
+}
+
+.content{
+    background-color: #141313ff;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contentForm{
+    max-width: 1024px;
+    width: 100%;
+    padding:  0 18px;
+    padding-bottom: 28px;
+    margin-top: 28px;
+}
+
+.title {
+     color: #fff;
+     font-size: 24px;
+     font-weight: 500;
+     margin-bottom: 24px;
+}
+
+.checkboxArea label{
+    margin-left: 8px;
+    color: #fff;    
+
+}
+
+.checkboxArea {
+    margin: 14px 0;
+}
+
+.checkbox {
+    width: 16px;
+    height: 16px; 
+}
+
+.button {
+    width: 100%; 
+    border-radius: 14px;
+    border: 0;       
+    padding: 12px 0;
+    background: rgb(28, 61, 131);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    font-size: 18px;
+}
+
+.button:hover {
+    transform: scale(1.05); 
+}
+
+.taskContainer{
+    max-width: 1024px;
+    width: 100%;
+    margin: 28px auto 0;
+    padding: 0 18px;
+    padding-bottom: 28px;
+}
+
+.tagContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.taskContainer h1{
+    text-align: center; 
+    font-size: 24px; 
+    margin-bottom: 14px;
+}
+
+.task {
+    width: 100%;
+    margin-bottom: 14px;
+    line-height: 150%; 
+    display: flex; 
+    border: 1px solid #ccc; 
+    border-radius: 4px;
+    padding: 14px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.tag{
+    background-color: #791d06ff;
+    color: #fff;
+    padding: 4px 4px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.shareButton{ 
+    background: transparent;
+    border: 0;
+    margin: 0 4px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out; 
+    padding-right: 1024px;
+     
+   
+}
+
+.taskContent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.taskContent p{
+    font-size: 18px;
+    color: #131212;
+    margin: 0 4px;
+}
+
+.trashButton{
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
